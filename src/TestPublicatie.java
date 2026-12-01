@@ -30,17 +30,52 @@ public class TestPublicatie {
         r1.setNrPagini(500);
         r1.setEditura("Cartea Romaneasca");
         r1.setTipCoperta("Cartonata");
+        
+        r2.setNrPagini(r2.getNrPagini() /2);
+
         r1.afisareInformatii();
         System.out.println("---------");
         r2.afisareInformatii();
         System.out.println("---------");
         r3.afisareInformatii();
+
+        Object[] manuale = new Object[10];
+        manuale[0] = m1;
+        manuale[1] = m2;
+        manuale[2] = m3;
+        manuale[3] = new Manual();
+        manuale[4] = new Manual();
+        manuale[5] = new Manual();
+        manuale[6] = new Manual();
+        manuale[7] = new Manual();
+        manuale[8] = new Manual();
+        manuale[9] = new Manual();
+
+        System.out.println("\n==== VECTOR PENTRU 10 MANUALE ====");
+        for (int i = 0; i < manuale.length; i++) {
+            System.out.println(manuale[i]);
+        }
+
+        Object[] romane = new Object[10];
+        romane[0] = r1;
+        romane[1] = r2;
+        romane[2] = r3;
+        romane[3] = new Roman();
+        romane[4] = new Roman();
+        romane[5] = new Roman();
+        romane[6] = new Roman();
+        romane[7] = new Roman();
+        romane[8] = new Roman();
+        romane[9] = new Roman();
+
+        System.out.println("\n==== VECTOR PENTRU 10 ROMANE ====");
+        for (int i = 0; i < romane.length; i++) {
+            System.out.println(romane[i]);
+        }
+
         System.out.println("\n===== TEST GETTERI =====");
-
         System.out.println("Titlul manualului: " + m2.getTitlu());
-
         System.out.println("Autorul romanului: " + r2.getAutor());
-
         System.out.println("Pretul romanului: " + r2.getPret());
 
 
