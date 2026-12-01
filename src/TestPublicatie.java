@@ -1,3 +1,6 @@
+import java.util.ArrayList;
+import java.util.Vector;
+
 public class TestPublicatie {
     public static void main(String[] args) {
         System.out.println("===MANUALE===");
@@ -182,6 +185,43 @@ public class TestPublicatie {
         System.out.println("Titlul ziarului: " + z2.getTitlu());
         System.out.println("Localitatea ziarului: " + z2.getLocalitate());
         System.out.println("Pretul ziarului: " + z2.getPret());
+
+        // Vector cu 10 elemente din clasa Dictionar
+        Object[] dictionare = new Object[10];
+        dictionare[0] = new Dictionar("DEX", "Academia Romana", 2021, 150.00, "Romana", 75000, "Explicativ", "Univers Enciclopedic", true, "Tiparit");
+        dictionare[1] = new Dictionar("Oxford English Dictionary", "Oxford Press", 2020, 200.00, "Engleza", 60000, "Explicativ", "Oxford", true, "Tiparit");
+        dictionare[2] = new Dictionar("Dictionar Roman-Englez", "Leon Levitchi", 2019, 85.50, "Romana-Engleza", 45000, "Bilingv", "Teora", true, "Tiparit");
+        dictionare[3] = new Dictionar("Dictionar Francez-Roman", "Gheorghe Bulgar", 2018, 72.00, "Franceza-Romana", 38000, "Bilingv", "Corint", false, "Tiparit");
+        dictionare[4] = new Dictionar("Dictionar de Sinonime", "Mircea Seche", 2022, 95.00, "Romana", 50000, "Sinonime", "Litera", true, "Tiparit");
+        dictionare[5] = new Dictionar("Dictionar Medical", "Valeriu Rusu", 2021, 180.00, "Romana", 40000, "Specializat", "Medicala", true, "Tiparit");
+        dictionare[6] = new Dictionar("Dictionar German-Roman", "Mihai Isbasescu", 2017, 68.00, "Germana-Romana", 35000, "Bilingv", "Niculescu", false, "Digital");
+        dictionare[7] = new Dictionar("Dictionar de Neologisme", "Florin Marcu", 2020, 110.00, "Romana", 42000, "Neologisme", "Saeculum", true, "Tiparit");
+        dictionare[8] = new Dictionar("Dictionar Spaniol-Roman", "Ioana Anghel", 2023, 79.90, "Spaniola-Romana", 32000, "Bilingv", "Polirom", true, "Digital");
+        dictionare[9] = new Dictionar("Dictionar Juridic", "Ion Deleanu", 2022, 130.00, "Romana", 25000, "Specializat", "CH Beck", true, "Tiparit");
+
+        System.out.println("\n===== VECTOR 10 DICTIONARE =====");
+        for (int i = 0; i < dictionare.length; i++) {
+            System.out.println("--- Dictionar " + (i + 1) + " ---");
+            System.out.println(dictionare[i]);
+        }
+
+        // Vector cu 10 elemente din clasa Enciclopedie
+        ArrayList<Object> enciclopedii = new ArrayList<>();
+        enciclopedii.add(new Enciclopedie("Enciclopedia Universala Britanica", "Britannica", 2018, 450.00, 10, "General", 25000, "Litera", true, "Adulti"));
+        enciclopedii.add(new Enciclopedie("Enciclopedia Animalelor", "National Geographic", 2022, 120.00, 3, "Zoologie", 1500, "RAO", true, "Copii"));
+        enciclopedii.add(new Enciclopedie("Enciclopedia Istoriei Lumii", "Jane Bingham", 2020, 165.00, 4, "Istorie", 3200, "Corint", true, "General"));
+        enciclopedii.add(new Enciclopedie("Enciclopedia Spatiului", "Heather Couper", 2021, 140.00, 2, "Astronomie", 1800, "Litera", true, "Tineri"));
+        enciclopedii.add(new Enciclopedie("Enciclopedia Corpului Uman", "Steve Parker", 2019, 135.00, 1, "Medicina", 1200, "RAO", true, "General"));
+        enciclopedii.add(new Enciclopedie("Enciclopedia Plantelor", "Christopher Brickell", 2017, 190.00, 2, "Botanica", 5000, "Enciclopedia RAO", true, "Adulti"));
+        enciclopedii.add(new Enciclopedie("Enciclopedia Stiintei", "Dorling Kindersley", 2023, 155.00, 1, "Stiinta", 2400, "Litera", true, "Elevi"));
+        enciclopedii.add(new Enciclopedie("Enciclopedia Geografica a Lumii", "Silviu Negut", 2020, 210.00, 5, "Geografie", 4100, "Meronia", false, "Adulti"));
+        enciclopedii.add(new Enciclopedie("Enciclopedia Artei", "Andrew Graham-Dixon", 2018, 280.00, 3, "Arta", 2900, "Vellant", true, "Adulti"));
+        enciclopedii.add(new Enciclopedie("Enciclopedia Tehnologiei", "Clive Gifford", 2024, 145.00, 2, "Tehnologie", 2100, "Art", true, "Tineri"));
+
+        System.out.println("\n===== VECTOR 10 ENCICLOPEDII =====");
+        for (Object obj : enciclopedii) {
+            System.out.println(obj);
+        }
     }
 }
 

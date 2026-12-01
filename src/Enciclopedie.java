@@ -16,9 +16,7 @@ public class Enciclopedie extends Publicatie {
         this.grupTinta = "";
     }
 
-    public Enciclopedie(String titlu, String autor, int anAparitie, double pret,
-                        int numarVolume, String domeniu, int numarArticole,
-                        String editura, boolean continePlanseColor, String grupTinta) {
+    public Enciclopedie(String titlu, String autor, int anAparitie, double pret, int numarVolume, String domeniu, int numarArticole, String editura, boolean continePlanseColor, String grupTinta) {
         super(titlu, autor, anAparitie, pret);
         this.numarVolume = numarVolume;
         this.domeniu = domeniu;
