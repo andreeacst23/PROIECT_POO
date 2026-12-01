@@ -155,6 +155,34 @@ public class TestPublicatie {
         System.out.println("-----------");
         rev3.afisareInformatii();
 
+        // Cream un vector de tip Object cu 10 pozitii
+        Object[] reviste = new Object[10];
+
+// Introducem primele 3 obiecte deja create
+        reviste[0] = rev1;
+        reviste[1] = rev2;
+        reviste[2] = rev3;
+
+// Completam vectorul cu alte 7 obiecte Revista
+        reviste[3] = new Revista();
+        reviste[4] = new Revista();
+        reviste[5] = new Revista();
+        reviste[6] = new Revista();
+        reviste[7] = new Revista();
+        reviste[8] = new Revista();
+        reviste[9] = new Revista();
+
+// Afisam titlul sectiunii
+        System.out.println("\n==== VECTOR PENTRU 10 REVISTE ====");
+
+// Parcurgem vectorul de la prima pana la ultima pozitie
+        for (int i = 0; i < reviste.length; i++) {
+
+            // Afisam fiecare obiect din vector
+            System.out.println(reviste[i]);
+        }
+
+
         System.out.println("\n=== ZIARE ===");
 
         Ziar z1 = new Ziar();
@@ -170,11 +198,40 @@ public class TestPublicatie {
         z1.setLocalitate("Galati");
         z1.setNumarPagini(16);
 
+        z2.setLocalitate("Galati");
+
         z1.afisareInformatii();
         System.out.println("-----------");
         z2.afisareInformatii();
         System.out.println("-----------");
         z3.afisareInformatii();
+
+        // definim un vector de tip Object cu 10 pozitii
+        Object[] ziare = new Object[10];
+
+// Introducem primele 3 obiecte deja create
+        ziare[0] = z1;
+        ziare[1] = z2;
+        ziare[2] = z3;
+
+// Completam vectorul cu alte 7 obiecte Ziar
+        ziare[3] = new Ziar();
+        ziare[4] = new Ziar();
+        ziare[5] = new Ziar();
+        ziare[6] = new Ziar();
+        ziare[7] = new Ziar();
+        ziare[8] = new Ziar();
+        ziare[9] = new Ziar();
+
+// Afisam titlul sectiunii
+        System.out.println("\n==== VECTOR PENTRU 10 ZIARE ====");
+
+// Parcurgem vectorul de la prima pana la ultima pozitie
+        for (int i = 0; i < ziare.length; i++) {
+
+            // Afisam fiecare obiect din vector
+            System.out.println(ziare[i]);
+        }
 
         System.out.println("\n===== TEST GETTERI =====");
 
