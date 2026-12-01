@@ -54,7 +54,7 @@ public class TestPublicatie {
         manuale[8] = new Manual();
         manuale[9] = new Manual();
 
-        System.out.println("\n==== VECTOR PENTRU 10 MANUALE ====");
+        System.out.println("\nVECTOR PENTRU 10 MANUALE ");
         for (int i = 0; i < manuale.length; i++) {
             System.out.println(manuale[i]);
         }
@@ -71,7 +71,7 @@ public class TestPublicatie {
         romane[8] = new Roman();
         romane[9] = new Roman();
 
-        System.out.println("\n==== VECTOR PENTRU 10 ROMANE ====");
+        System.out.println("\nVECTOR PENTRU 10 ROMANE");
         for (int i = 0; i < romane.length; i++) {
             System.out.println(romane[i]);
         }
