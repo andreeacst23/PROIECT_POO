@@ -1,5 +1,8 @@
 import java.util.ArrayList;
 import java.util.Vector;
+import javax.swing.*;
+import java.awt.*;
+
 
 public class TestPublicatie {
     public static void main(String[] args) {
@@ -33,8 +36,8 @@ public class TestPublicatie {
         r1.setNrPagini(500);
         r1.setEditura("Cartea Romaneasca");
         r1.setTipCoperta("Cartonata");
-        
-        r2.setNrPagini(r2.getNrPagini() /2);
+
+        r2.setNrPagini(r2.getNrPagini() / 2);
 
         r1.afisareInformatii();
         System.out.println("---------");
@@ -55,9 +58,9 @@ public class TestPublicatie {
         manuale[9] = new Manual();
 
         System.out.println("\nVECTOR PENTRU 10 MANUALE ");
-        for (int i = 0; i < manuale.length; i++) {
+        for (int i = 0; i < manuale.length; i += 2){
             System.out.println(manuale[i]);
-        }
+    }
 
         Object[] romane = new Object[10];
         romane[0] = r1;
@@ -279,7 +282,90 @@ public class TestPublicatie {
         for (Object obj : enciclopedii) {
             System.out.println(obj);
         }
+        interfataGrafica(manuale, romane);
     }
+
+    //De aici incep punctele 4 si 5
+
+    public static String cautaManuale(Object[] manuale, String materie, int nrMinimPagini) {
+        String rezultat = "";
+
+        for (int i = 0; i < manuale.length; i++) {
+            Manual m = (Manual) manuale[i];
+
+            if (materie.equalsIgnoreCase(m.getMaterie()) &&
+                    m.getNrPagini() >= nrMinimPagini){
+                rezultat += m.toString() + "\n";
+            }
+        }
+        return rezultat;
+    }
+
+    public static String cautaRomane(Object[] romane, String genLiterar, int nrMinimPagini) {
+        String rezultat = "";
+
+        for (int i = 0; i < romane.length; i++) {
+            Roman r = (Roman) romane[i];
+
+            if (genLiterar.equalsIgnoreCase(r.getGenLiterar()) &&
+                    r.getNrPagini() >= nrMinimPagini) {
+                rezultat += r.toString() + "\n";
+            }
+        }
+        return rezultat;
+    }
+
+    public static void interfataGrafica(Object[] manuale, Object[] romane) {
+        JFrame f = new JFrame("Cautare publicatii");
+        f.setSize(500, 400);
+        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        f.setLayout(new FlowLayout());
+
+        JComboBox<String> tip = new JComboBox<>(new String[]{"Manual", "Roman"});
+
+        JTextField conditie1 = new JTextField(15);
+        JTextField conditie2 = new JTextField(15);
+
+        JButton cauta = new JButton("Cauta");
+
+        JTextArea rezultat = new JTextArea(12, 40);
+        rezultat.setEditable(false);
+
+        f.add(new JLabel("Alege tipul publicatiei:"));
+        f.add(tip);
+        f.add(new JLabel("Materia / Gen literar:"));
+        f.add(conditie1);
+        f.add(new JLabel("Numar minim de pagini:"));
+        f.add(conditie2);
+        f.add(cauta);
+        f.add(new JScrollPane(rezultat));
+
+        cauta.addActionListener(e -> {
+            try {
+                String valoare1 = conditie1.getText();
+                int valoare2 = Integer.parseInt(conditie2.getText());
+
+                String rezultatCautare;
+
+                if (tip.getSelectedItem().equals("Manual")) {
+                    rezultatCautare = cautaManuale(manuale, valoare1, valoare2);
+                } else {
+                    rezultatCautare = cautaRomane(romane, valoare1, valoare2);
+                }
+
+                if (rezultatCautare.isEmpty()) {
+                    rezultat.setText("Nu exista publicatii care sa indeplineasca aceste conditii.");
+                } else {
+                    rezultat.setText(rezultatCautare);
+                }
+
+            } catch (NumberFormatException ex) {
+                JOptionPane.showMessageDialog(f, "Introdu un numar valid de pagini!");
+            }
+        });
+        f.setVisible(true);
+    }
+
 }
 
 
