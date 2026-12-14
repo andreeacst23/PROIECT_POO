@@ -450,7 +450,7 @@ public class TestPublicatie {
 
     public static void scrieInFisier(ArrayList<Object> lista, String numeFisier){
         try (BufferedWriter bw = new BufferedWriter(new FileWriter(numeFisier))) {
-            for(Object obj : enciclopedii){
+            for(Object obj : lista){
                 bw.write(obj.toString());
                 bw.newLine();
                 bw.write("------------------");
