@@ -2,7 +2,7 @@ import java.util.ArrayList;
 import java.util.Vector;
 import javax.swing.*;
 import java.awt.*;
-
+import java.io.*;
 
 public class TestPublicatie {
     public static void main(String[] args) {
@@ -282,7 +282,12 @@ public class TestPublicatie {
         for (Object obj : enciclopedii) {
             System.out.println(obj);
         }
-        interfataGrafica(manuale, romane);
+        interfataGrafica(manuale, romane, dictionare, enciclopedii);
+
+        scrieInFisier(manuale, "manuale.txt");
+        scrieInFisier(romane, "romane.txt");
+        scrieInFisier(dictionare, "dictionare.txt");
+        scrieInFisier(enciclopedii, "enciclopedii.txt");
     }
 
     //De aici incep punctele 4 si 5
@@ -315,15 +320,51 @@ public class TestPublicatie {
         return rezultat;
     }
 
-    public static void interfataGrafica(Object[] manuale, Object[] romane) {
+    public static String cautaDictionare(Object[] dictionare, String limba, int nrMinimCuvinte) {
+        String rezultat = "";
+
+        for (int i = 0; i < dictionare.length; i++) {
+            Dictionar d = (Dictionar) dictionare[i];
+
+            if (limba.equalsIgnoreCase(d.getLimba()) &&
+                    d.getNumarCuvinte() >= nrMinimCuvinte) {
+                System.out.println(d);
+                rezultat += d.toString() + "\n\n";
+            }
+        }
+        return rezultat;
+    }
+
+    public static String cautaEnciclopedii(ArrayList<Object> enciclopedii, String grupTinta, int nrMinimVolume) {
+        String rezultat = "";
+
+        for (int i = 0; i < enciclopedii.size(); i++) {
+            Enciclopedie enc = (Enciclopedie) enciclopedii.get(i);
+
+            if (grupTinta.equalsIgnoreCase(enc.getGrupTinta()) &&
+                    enc.getNumarVolume() >= nrMinimVolume) {
+                System.out.println(enc);
+                rezultat += enc.toString() + "\n\n";
+            }
+        }
+        return rezultat;
+    }
+
+    public static void interfataGrafica(Object[] manuale, Object[] romane,
+                                        Object[] dictionare, ArrayList<Object> enciclopedii) {
         JFrame f = new JFrame("Cautare publicatii");
-        f.setSize(500, 400);
+        f.setSize(520, 420);
         f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         f.setLayout(new FlowLayout());
 
-        JComboBox<String> tip = new JComboBox<>(new String[]{"Manual", "Roman"});
+        JComboBox<String> tip = new JComboBox<>(new String[]{
+            "Manual", "Roman", "Dictionar", "Enciclopedie"
+        });
 
+        JLabel labelCond1 = new JLabel("Materia:");
         JTextField conditie1 = new JTextField(15);
+
+        JLabel labelCond2 = new JLabel("Numar minim de pagini:");
         JTextField conditie2 = new JTextField(15);
 
         JButton cauta = new JButton("Cauta");
@@ -331,27 +372,54 @@ public class TestPublicatie {
         JTextArea rezultat = new JTextArea(12, 40);
         rezultat.setEditable(false);
 
+        tip.addActionListener(e -> {
+            String selectie = String.valueOf(tip.getSelectedItem());
+            switch (selectie) {
+                case "Manual" -> {
+                    labelCond1.setText("Materia:");
+                    labelCond2.setText("Numar minim de pagini:");
+                }
+                case "Roman" -> {
+                    labelCond1.setText("Gen Literar:");
+                    labelCond2.setText("Numar minim de pagini:");
+                }
+                case "Dictionar" -> {
+                    labelCond1.setText("Limba:");
+                    labelCond2.setText("Numar minim de cuvinte:");
+                }
+                case "Enciclopedie" -> {
+                    labelCond1.setText("Grup tinta:");
+                    labelCond2.setText("Numar minim de volume:");
+                }
+            }
+
+            f.revalidate();
+            f.repaint();
+        });
+
         f.add(new JLabel("Alege tipul publicatiei:"));
         f.add(tip);
-        f.add(new JLabel("Materia / Gen literar:"));
+        f.add(labelCond1);
         f.add(conditie1);
-        f.add(new JLabel("Numar minim de pagini:"));
+        f.add(labelCond2);
         f.add(conditie2);
         f.add(cauta);
         f.add(new JScrollPane(rezultat));
 
         cauta.addActionListener(e -> {
             try {
-                String valoare1 = conditie1.getText();
-                int valoare2 = Integer.parseInt(conditie2.getText());
+                String valoare1 = conditie1.getText().trim();
+                int valoare2 = Integer.parseInt(conditie2.getText().trim());
 
-                String rezultatCautare;
+                String selectie = String.valueOf(tip.getSelectedItem());
+                String rezultatCautare = switch (selectie) {
+                    case "Manual"       -> cautaManuale(manuale, valoare1, valoare2);
+                    case "Roman"        -> cautaRomane(romane, valoare1, valoare2);
+                    case "Dictionar"    -> cautaDictionare(dictionare, valoare1, valoare2);
+                    case "Enciclopedie" -> cautaEnciclopedii(enciclopedii, valoare1, valoare2);
 
-                if (tip.getSelectedItem().equals("Manual")) {
-                    rezultatCautare = cautaManuale(manuale, valoare1, valoare2);
-                } else {
-                    rezultatCautare = cautaRomane(romane, valoare1, valoare2);
-                }
+                    default -> "";
+                };
 
                 if (rezultatCautare.isEmpty()) {
                     rezultat.setText("Nu exista publicatii care sa indeplineasca aceste conditii.");
@@ -360,12 +428,50 @@ public class TestPublicatie {
                 }
 
             } catch (NumberFormatException ex) {
-                JOptionPane.showMessageDialog(f, "Introdu un numar valid de pagini!");
+                JOptionPane.showMessageDialog(f, "Introdu un numar intreg valid pentru \""+labelCond2.getText().replace(":","") + "\"!");
             }
         });
         f.setVisible(true);
     }
+    // EX 6
 
+    public static void scrieInFisier(Object[] vector, String numeFisier){
+        try (BufferedWriter bw = new BufferedWriter(new FileWriter(numeFisier))) {
+            for(Object obj : vector){
+                bw.write(obj.toString());
+                bw.newLine();
+                bw.write("------------------");
+                bw.newLine();
+            }
+        } catch (IOException e){
+            System.out.println("Eroare la scrierea fisierului: " + e.getMessage());
+        }
+    }
+
+    public static void scrieInFisier(ArrayList<Object> lista, String numeFisier){
+        try (BufferedWriter bw = new BufferedWriter(new FileWriter(numeFisier))) {
+            for(Object obj : enciclopedii){
+                bw.write(obj.toString());
+                bw.newLine();
+                bw.write("------------------");
+                bw.newLine();
+            }
+        } catch (IOException e){
+            System.out.println("Eroare la scrierea fisierului: " + e.getMessage());
+        }
+    }
+
+    public static void citesteDinFisier(String numeFisier){
+        System.out.println("\n=== CITIRE DIN FIISERUL  " + numeFisier + " ===");
+        try (BufferedReader br = new BufferedReader(new FileReader(numeFisier))) {
+            String linie;
+            while((linie = br.readLine()) != null){
+                System.out.println(linie);
+            }
+        } catch (IOException e) {
+            System.out.println("Eroare la scrierea fisierului: " + e.getMessage());
+        }
+    }
 }
 
 
