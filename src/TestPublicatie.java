@@ -288,6 +288,15 @@ public class TestPublicatie {
         scrieInFisier(romane, "romane.txt");
         scrieInFisier(dictionare, "dictionare.txt");
         scrieInFisier(enciclopedii, "enciclopedii.txt");
+        scrieInFisier(ziare, "ziare.txt");
+        scrieInFisier(reviste, "reviste.txt");
+
+        citesteDinFisier("manuale.txt");
+        citesteDinFisier("romane.txt");
+        citesteDinFisier("dictionare.txt");
+        citesteDinFisier("enciclopedii.txt");
+        citesteDinFisier("ziare.txt");
+        citesteDinFisier("reviste.txt");
     }
 
     //De aici incep punctele 4 si 5
