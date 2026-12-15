@@ -1,0 +1,90 @@
+REVISTA
+Titlu: Stiinta si Tehnica
+Autor: Mihai Popescu
+An aparitie: 2024
+Pret: 20.0
+Domeniu: Tehnologie
+Periodicitate: Saptamanala
+Numar pagini: 80
+------------------
+REVISTA
+Titlu: National Geographic
+Autor: John Smith
+An aparitie: 2023
+Pret: 25.0
+Domeniu: Stiinta
+Periodicitate: Lunara
+Numar pagini: 100
+------------------
+REVISTA
+Titlu: National Geographic
+Autor: John Smith
+An aparitie: 2023
+Pret: 25.0
+Domeniu: Stiinta
+Periodicitate: Lunara
+Numar pagini: 100
+------------------
+REVISTA
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Domeniu: 
+Periodicitate: 
+Numar pagini: 0
+------------------
+REVISTA
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Domeniu: 
+Periodicitate: 
+Numar pagini: 0
+------------------
+REVISTA
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Domeniu: 
+Periodicitate: 
+Numar pagini: 0
+------------------
+REVISTA
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Domeniu: 
+Periodicitate: 
+Numar pagini: 0
+------------------
+REVISTA
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Domeniu: 
+Periodicitate: 
+Numar pagini: 0
+------------------
+REVISTA
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Domeniu: 
+Periodicitate: 
+Numar pagini: 0
+------------------
+REVISTA
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Domeniu: 
+Periodicitate: 
+Numar pagini: 0
+------------------

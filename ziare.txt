@@ -1,0 +1,90 @@
+ZIAR
+Titlu: Viata Libera
+Autor: Redactia Viata Libera
+An aparitie: 2024
+Pret: 4.0
+Editie: Locala
+Localitate: Galati
+Numar pagini: 16
+------------------
+ZIAR
+Titlu: Adevarul
+Autor: Redactia Adevarul
+An aparitie: 2023
+Pret: 5.0
+Editie: Nationala
+Localitate: Galati
+Numar pagini: 20
+------------------
+ZIAR
+Titlu: Adevarul
+Autor: Redactia Adevarul
+An aparitie: 2023
+Pret: 5.0
+Editie: Nationala
+Localitate: Bucuresti
+Numar pagini: 20
+------------------
+ZIAR
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Editie: 
+Localitate: 
+Numar pagini: 0
+------------------
+ZIAR
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Editie: 
+Localitate: 
+Numar pagini: 0
+------------------
+ZIAR
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Editie: 
+Localitate: 
+Numar pagini: 0
+------------------
+ZIAR
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Editie: 
+Localitate: 
+Numar pagini: 0
+------------------
+ZIAR
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Editie: 
+Localitate: 
+Numar pagini: 0
+------------------
+ZIAR
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Editie: 
+Localitate: 
+Numar pagini: 0
+------------------
+ZIAR
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Editie: 
+Localitate: 
+Numar pagini: 0
+------------------

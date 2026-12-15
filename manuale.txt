@@ -1,0 +1,100 @@
+MANUAL
+Titlu: Informatica
+Autor: Maria Ionescu
+An aparitie: 2021
+Pret: 35.0
+Materie: 
+Numar pagini: 178
+Nivel studiu: Gimnaziu
+Editura: Corint
+------------------
+MANUAL
+Titlu: Matematica
+Autor: Andrei Popescu
+An aparitie: 2023
+Pret: 50.0
+Materie: Matematica
+Numar pagini: 200
+Nivel studiu: Liceu
+Editura: Art
+------------------
+MANUAL
+Titlu: Matematica
+Autor: Andrei Popescu
+An aparitie: 2023
+Pret: 50.0
+Materie: Matematica
+Numar pagini: 200
+Nivel studiu: Liceu
+Editura: Art
+------------------
+MANUAL
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Materie: 
+Numar pagini: 0
+Nivel studiu: 
+Editura: 
+------------------
+MANUAL
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Materie: 
+Numar pagini: 0
+Nivel studiu: 
+Editura: 
+------------------
+MANUAL
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Materie: 
+Numar pagini: 0
+Nivel studiu: 
+Editura: 
+------------------
+MANUAL
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Materie: 
+Numar pagini: 0
+Nivel studiu: 
+Editura: 
+------------------
+MANUAL
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Materie: 
+Numar pagini: 0
+Nivel studiu: 
+Editura: 
+------------------
+MANUAL
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Materie: 
+Numar pagini: 0
+Nivel studiu: 
+Editura: 
+------------------
+MANUAL
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Materie: 
+Numar pagini: 0
+Nivel studiu: 
+Editura: 
+------------------

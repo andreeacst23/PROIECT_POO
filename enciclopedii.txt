@@ -1,0 +1,120 @@
+ENCICLOPEDIE
+Titlu: Enciclopedia Universala Britanica
+Autor: Britannica
+An aparitie: 2018
+Pret: 450.0
+Numar volume: 10
+Domeniu: General
+Numar articole: 25000
+Editura: Litera
+Contine planse color: Da
+Grup tinta: Adulti
+------------------
+ENCICLOPEDIE
+Titlu: Enciclopedia Animalelor
+Autor: National Geographic
+An aparitie: 2022
+Pret: 120.0
+Numar volume: 3
+Domeniu: Zoologie
+Numar articole: 1500
+Editura: RAO
+Contine planse color: Da
+Grup tinta: Copii
+------------------
+ENCICLOPEDIE
+Titlu: Enciclopedia Istoriei Lumii
+Autor: Jane Bingham
+An aparitie: 2020
+Pret: 165.0
+Numar volume: 4
+Domeniu: Istorie
+Numar articole: 3200
+Editura: Corint
+Contine planse color: Da
+Grup tinta: General
+------------------
+ENCICLOPEDIE
+Titlu: Enciclopedia Spatiului
+Autor: Heather Couper
+An aparitie: 2021
+Pret: 140.0
+Numar volume: 2
+Domeniu: Astronomie
+Numar articole: 1800
+Editura: Litera
+Contine planse color: Da
+Grup tinta: Tineri
+------------------
+ENCICLOPEDIE
+Titlu: Enciclopedia Corpului Uman
+Autor: Steve Parker
+An aparitie: 2019
+Pret: 135.0
+Numar volume: 1
+Domeniu: Medicina
+Numar articole: 1200
+Editura: RAO
+Contine planse color: Da
+Grup tinta: General
+------------------
+ENCICLOPEDIE
+Titlu: Enciclopedia Plantelor
+Autor: Christopher Brickell
+An aparitie: 2017
+Pret: 190.0
+Numar volume: 2
+Domeniu: Botanica
+Numar articole: 5000
+Editura: Enciclopedia RAO
+Contine planse color: Da
+Grup tinta: Adulti
+------------------
+ENCICLOPEDIE
+Titlu: Enciclopedia Stiintei
+Autor: Dorling Kindersley
+An aparitie: 2023
+Pret: 155.0
+Numar volume: 1
+Domeniu: Stiinta
+Numar articole: 2400
+Editura: Litera
+Contine planse color: Da
+Grup tinta: Elevi
+------------------
+ENCICLOPEDIE
+Titlu: Enciclopedia Geografica a Lumii
+Autor: Silviu Negut
+An aparitie: 2020
+Pret: 210.0
+Numar volume: 5
+Domeniu: Geografie
+Numar articole: 4100
+Editura: Meronia
+Contine planse color: Nu
+Grup tinta: Adulti
+------------------
+ENCICLOPEDIE
+Titlu: Enciclopedia Artei
+Autor: Andrew Graham-Dixon
+An aparitie: 2018
+Pret: 280.0
+Numar volume: 3
+Domeniu: Arta
+Numar articole: 2900
+Editura: Vellant
+Contine planse color: Da
+Grup tinta: Adulti
+------------------
+ENCICLOPEDIE
+Titlu: Enciclopedia Tehnologiei
+Autor: Clive Gifford
+An aparitie: 2024
+Pret: 145.0
+Numar volume: 2
+Domeniu: Tehnologie
+Numar articole: 2100
+Editura: Art
+Contine planse color: Da
+Grup tinta: Tineri
+------------------

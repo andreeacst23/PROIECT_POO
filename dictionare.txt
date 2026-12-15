@@ -1,0 +1,120 @@
+DICTIONAR
+Titlu: DEX
+Autor: Academia Romana
+An aparitie: 2021
+Pret: 150.0
+Limba: Romana
+Numar cuvinte: 75000
+Tip dictionar: Explicativ
+Editura: Univers Enciclopedic
+Editie revizuita: Da
+Format: Tiparit
+------------------
+DICTIONAR
+Titlu: Oxford English Dictionary
+Autor: Oxford Press
+An aparitie: 2020
+Pret: 200.0
+Limba: Engleza
+Numar cuvinte: 60000
+Tip dictionar: Explicativ
+Editura: Oxford
+Editie revizuita: Da
+Format: Tiparit
+------------------
+DICTIONAR
+Titlu: Dictionar Roman-Englez
+Autor: Leon Levitchi
+An aparitie: 2019
+Pret: 85.5
+Limba: Romana-Engleza
+Numar cuvinte: 45000
+Tip dictionar: Bilingv
+Editura: Teora
+Editie revizuita: Da
+Format: Tiparit
+------------------
+DICTIONAR
+Titlu: Dictionar Francez-Roman
+Autor: Gheorghe Bulgar
+An aparitie: 2018
+Pret: 72.0
+Limba: Franceza-Romana
+Numar cuvinte: 38000
+Tip dictionar: Bilingv
+Editura: Corint
+Editie revizuita: Nu
+Format: Tiparit
+------------------
+DICTIONAR
+Titlu: Dictionar de Sinonime
+Autor: Mircea Seche
+An aparitie: 2022
+Pret: 95.0
+Limba: Romana
+Numar cuvinte: 50000
+Tip dictionar: Sinonime
+Editura: Litera
+Editie revizuita: Da
+Format: Tiparit
+------------------
+DICTIONAR
+Titlu: Dictionar Medical
+Autor: Valeriu Rusu
+An aparitie: 2021
+Pret: 180.0
+Limba: Romana
+Numar cuvinte: 40000
+Tip dictionar: Specializat
+Editura: Medicala
+Editie revizuita: Da
+Format: Tiparit
+------------------
+DICTIONAR
+Titlu: Dictionar German-Roman
+Autor: Mihai Isbasescu
+An aparitie: 2017
+Pret: 68.0
+Limba: Germana-Romana
+Numar cuvinte: 35000
+Tip dictionar: Bilingv
+Editura: Niculescu
+Editie revizuita: Nu
+Format: Digital
+------------------
+DICTIONAR
+Titlu: Dictionar de Neologisme
+Autor: Florin Marcu
+An aparitie: 2020
+Pret: 110.0
+Limba: Romana
+Numar cuvinte: 42000
+Tip dictionar: Neologisme
+Editura: Saeculum
+Editie revizuita: Da
+Format: Tiparit
+------------------
+DICTIONAR
+Titlu: Dictionar Spaniol-Roman
+Autor: Ioana Anghel
+An aparitie: 2023
+Pret: 79.9
+Limba: Spaniola-Romana
+Numar cuvinte: 32000
+Tip dictionar: Bilingv
+Editura: Polirom
+Editie revizuita: Da
+Format: Digital
+------------------
+DICTIONAR
+Titlu: Dictionar Juridic
+Autor: Ion Deleanu
+An aparitie: 2022
+Pret: 130.0
+Limba: Romana
+Numar cuvinte: 25000
+Tip dictionar: Specializat
+Editura: CH Beck
+Editie revizuita: Da
+Format: Tiparit
+------------------

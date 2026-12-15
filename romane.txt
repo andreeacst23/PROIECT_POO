@@ -1,0 +1,100 @@
+ROMAN
+Titlu: Morometii
+Autor: Marin Preda
+An aparitie: 1955
+Pret: 60.0
+Gen literar: Realist
+Numar pagini: 500
+Editura: Cartea Romaneasca
+Tip coperta: Cartonata
+------------------
+ROMAN
+Titlu: Baltagul
+Autor: Mihail Sadoveanu
+An aparitie: 1930
+Pret: 60.0
+Gen literar: Traditionalist
+Numar pagini: 125
+Editura: Cartea Romaneasca
+Tip coperta: Cartonata
+------------------
+ROMAN
+Titlu: Baltagul
+Autor: Mihail Sadoveanu
+An aparitie: 1930
+Pret: 60.0
+Gen literar: Traditionalist
+Numar pagini: 250
+Editura: Cartea Romaneasca
+Tip coperta: Cartonata
+------------------
+ROMAN
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Gen literar: 
+Numar pagini: 0
+Editura: 
+Tip coperta: 
+------------------
+ROMAN
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Gen literar: 
+Numar pagini: 0
+Editura: 
+Tip coperta: 
+------------------
+ROMAN
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Gen literar: 
+Numar pagini: 0
+Editura: 
+Tip coperta: 
+------------------
+ROMAN
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Gen literar: 
+Numar pagini: 0
+Editura: 
+Tip coperta: 
+------------------
+ROMAN
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Gen literar: 
+Numar pagini: 0
+Editura: 
+Tip coperta: 
+------------------
+ROMAN
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Gen literar: 
+Numar pagini: 0
+Editura: 
+Tip coperta: 
+------------------
+ROMAN
+Titlu: 
+Autor: 
+An aparitie: 0
+Pret: 0.0
+Gen literar: 
+Numar pagini: 0
+Editura: 
+Tip coperta: 
+------------------

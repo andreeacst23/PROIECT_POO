@@ -282,7 +282,7 @@ public class TestPublicatie {
         for (Object obj : enciclopedii) {
             System.out.println(obj);
         }
-        interfataGrafica(manuale, romane, dictionare, enciclopedii);
+        interfataGrafica(manuale, romane, dictionare, enciclopedii, reviste, ziare);
 
         scrieInFisier(manuale, "manuale.txt");
         scrieInFisier(romane, "romane.txt");
@@ -359,15 +359,52 @@ public class TestPublicatie {
         return rezultat;
     }
 
+
+    // TEMA 4 - CAUTARE REVISTE
+    public static String cautaReviste(Object[] reviste, String domeniu, int nrMinimPagini) {
+        String rezultat = "";
+
+        for (int i = 0; i < reviste.length; i++) {
+            Revista r = (Revista) reviste[i];
+
+            if (r.getDomeniu() != null &&
+                    domeniu.equalsIgnoreCase(r.getDomeniu()) &&
+                    r.getNumarPagini() >= nrMinimPagini) {
+
+                rezultat += r.toString() + "\n";
+            }
+        }
+
+        return rezultat;
+    }
+
+    // TEMA 4 - CAUTARE ZIARE
+    public static String cautaZiare(Object[] ziare, String localitate, int nrMinimPagini) {
+        String rezultat = "";
+
+        for (int i = 0; i < ziare.length; i++) {
+            Ziar z = (Ziar) ziare[i];
+
+            if (z.getLocalitate() != null &&
+                    localitate.equalsIgnoreCase(z.getLocalitate()) &&
+                    z.getNumarPagini() >= nrMinimPagini) {
+
+                rezultat += z.toString() + "\n";
+            }
+        }
+
+        return rezultat;
+    }
     public static void interfataGrafica(Object[] manuale, Object[] romane,
-                                        Object[] dictionare, ArrayList<Object> enciclopedii) {
+                                        Object[] dictionare, ArrayList<Object> enciclopedii,
+                                        Object[] reviste, Object[] ziare) {
         JFrame f = new JFrame("Cautare publicatii");
         f.setSize(520, 420);
         f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         f.setLayout(new FlowLayout());
 
         JComboBox<String> tip = new JComboBox<>(new String[]{
-            "Manual", "Roman", "Dictionar", "Enciclopedie"
+            "Manual", "Roman", "Dictionar", "Enciclopedie", "Revista", "Ziar"
         });
 
         JLabel labelCond1 = new JLabel("Materia:");
@@ -400,6 +437,15 @@ public class TestPublicatie {
                     labelCond1.setText("Grup tinta:");
                     labelCond2.setText("Numar minim de volume:");
                 }
+                case "Revista"-> {
+                    labelCond1.setText("Domeniu:");
+                    labelCond2.setText("Numar minim de pagini");
+                }
+
+                case "Ziar"-> {
+                    labelCond1.setText("Localitatea:");
+                    labelCond2.setText("Numar minim de pagini:");
+                }
             }
 
             f.revalidate();
@@ -426,6 +472,8 @@ public class TestPublicatie {
                     case "Roman"        -> cautaRomane(romane, valoare1, valoare2);
                     case "Dictionar"    -> cautaDictionare(dictionare, valoare1, valoare2);
                     case "Enciclopedie" -> cautaEnciclopedii(enciclopedii, valoare1, valoare2);
+                    case "Revista" -> cautaReviste(reviste, valoare1, valoare2);
+                    case "Ziar" -> cautaZiare(ziare, valoare1, valoare2);
 
                     default -> "";
                 };
